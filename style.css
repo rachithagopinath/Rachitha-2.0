@@ -584,6 +584,30 @@ footer {
 
 /* Mobile */
 @media (max-width: 768px) {
+    .navbar {
+        padding: 5px 12px;
+        top: 10px;
+        width: 98%;
+    }
+
+    .logo {
+        font-size: 0.8rem;
+        white-space: nowrap;
+    }
+
+    .nav-links {
+        gap: 8px;
+    }
+
+    .nav-links a {
+        font-size: 0.75rem;
+        white-space: nowrap;
+    }
+
+    .cta-btn {
+        padding: 6px 12px;
+        font-size: 0.65rem;
+    }
 
     .feature-span,
     .full-span {
