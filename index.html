@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rachitha 2.0</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Outfit:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+</head>
+
+<body>
+
+    <!-- Floating Navigation -->
+    <nav class="navbar">
+        <div class="logo">Rachitha 2.0</div>
+        <ul class="nav-links">
+            <li><a href="#whatsup">What's Up?</a></li>
+            <li><a href="#stats">Stats</a></li>
+            <li><a href="#lore">Lore</a></li>
+        </ul>
+        <button class="cta-btn">Join My Journey</button>
+    </nav>
+
+    <main>
+        <!-- HERO / INTRO -->
+        <section class="hero-header">
+            <!-- Removed sparkle emoji for cleaner look -->
+            <div class="decorative-sparkle"><ion-icon name="sparkles"></ion-icon></div>
+            <h1>Hi, I'm Rachitha</h1>
+            <p class="subtitle">notes from my current chapter ^^</p>
+        </section>
+
+        <!-- === TAB 1: WHATS UP? SECTION === -->
+        <section id="whatsup" class="whatsup-section">
+            <h2 class="section-badge">What's Up?</h2>
+
+            <div class="bento-grid">
+                <!-- Currently Building -->
+                <div class="bento-item building-card feature-span">
+                    <h3>Currently Building</h3>
+                    <div class="project-preview">
+                        <strong>Full-Stack Era</strong>
+                        <p>This site, a personal portfolio, and my full-stack learning era</p>
+                        <div class="progress-pill">In Progress</div>
+                    </div>
+                </div>
+
+                <!-- Latest Hyperfixation -->
+                <div class="bento-item fixation-card">
+                    <h3>Hyperfixation</h3>
+                    <p>Obsessed with:</p>
+                    <strong class="large-text">learning</strong>
+                </div>
+
+                <!-- Currently Reading -->
+                <div class="bento-item media-card reading">
+                    <h3>Reading</h3>
+                    <div class="media-item">
+                        <ion-icon name="book"></ion-icon>
+                        <span>Metamorphosis</span>
+                    </div>
+                    <p class="media-sub">by Franz Kafka</p>
+                </div>
+
+                <!-- Currently Listening -->
+                <div class="bento-item media-card listening">
+                    <h3>Listening</h3>
+                    <div class="media-item">
+                        <ion-icon name="musical-notes"></ion-icon>
+                        <span>DtMF</span>
+                    </div>
+                    <p class="media-sub">Bad Bunny</p>
+                </div>
+
+                <!-- Mood -->
+                <div class="bento-item mood-card">
+                    <h3>Current Mood</h3>
+                    <div class="mood-emoji"><ion-icon name="heart"></ion-icon></div>
+                    <p>Lovely</p>
+                </div>
+
+                <!-- Rotating Quote -->
+                <div class="bento-item quote-card full-span" id="quote-box">
+                    <blockquote id="quote-text">"Loading wisdom..."</blockquote>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Marquee Break -->
+        <section class="marquee-strip">
+            <div class="marquee-content">
+                <span>LOADING RACHITHA 2.0 • NACHCUWALLWWY CURLY HAIR • LEARNING • LOADING RACHITHA 2.0 • READING
+                    •</span>
+            </div>
+        </section>
+
+        <!-- === TAB 2: STATS SECTION === -->
+        <section id="stats" class="bento-grid-section">
+            <h2 class="section-badge">Player Stats</h2>
+
+            <div class="bento-grid">
+                <!-- GPA Tracker (Moved here) -->
+                <div class="bento-item gpa-card feature-span">
+                    <h3>Academic Stats</h3>
+                    <div class="gpa-display">
+                        <div class="sem-item">
+                            <span class="sem-label">Sem 1</span>
+                            <span class="sem-value">8.0</span>
+                        </div>
+                        <div class="sem-divider"></div>
+                        <div class="sem-item">
+                            <span class="sem-label">Sem 2</span>
+                            <span class="sem-value">Ongoing</span>
+                        </div>
+                    </div>
+                    <p class="cgpa-summary">CGPA: 8.0</p>
+                </div>
+
+                <!-- Coffee -->
+                <div class="bento-item stat-card coffee">
+                    <h3>Coffee Intake</h3>
+                    <div class="stat-value">5 Cups</div>
+                    <p>Critical System Fuel</p>
+                    <ion-icon name="cafe" class="stat-icon"></ion-icon>
+                </div>
+
+                <!-- Curiosity -->
+                <div class="bento-item stat-card curiosity">
+                    <h3>Curiosity</h3>
+                    <div class="stat-value">LVL 100</div>
+                    <p>Always asking "Why?"</p>
+                    <ion-icon name="telescope" class="stat-icon"></ion-icon>
+                </div>
+
+                <!-- Active Projects -->
+                <div class="bento-item projects-card">
+                    <h3>Active Projects</h3>
+                    <div class="project-list">
+                        <div class="project-item">
+                            <span>Personal Portfolio</span>
+                        </div>
+                    </div>
+                    <p>Building something really cool!</p>
+                </div>
+
+                <!-- Bonsai Skill Tree -->
+                <div class="bento-item stat-card bonsai-card">
+                    <h3>Skill Tree</h3>
+                    <div class="bonsai-container">
+                        <svg viewBox="0 0 100 100" class="bonsai-svg">
+                            <!-- Trunk -->
+                            <path d="M50 90 Q50 60 60 40 T70 20" stroke="#3D2B1F" stroke-width="4" fill="none"
+                                class="tree-trunk" />
+                            <!-- Branches -->
+                            <path d="M55 60 Q40 50 30 55" stroke="#3D2B1F" stroke-width="2" fill="none"
+                                class="branch" />
+                            <path d="M62 45 Q75 35 85 40" stroke="#3D2B1F" stroke-width="2" fill="none"
+                                class="branch" />
+                            <!-- Blossoms (Groups for scaling) -->
+                            <g class="blossoms">
+                                <!-- Group 1 (Visible at Stage 1) -->
+                                <circle cx="70" cy="20" r="5" fill="#FFC0CB" opacity="0.8" />
+                                <circle cx="30" cy="55" r="4" fill="#FFC0CB" opacity="0.8" />
+                                <circle cx="65" cy="18" r="3" fill="#FFE4E1" opacity="0.7" />
+                                <!-- Group 2 (Visible at Stage 2) -->
+                                <circle cx="85" cy="40" r="4" fill="#FFC0CB" opacity="0.8" />
+                                <circle cx="60" cy="35" r="3" fill="#FFC0CB" opacity="0.6" />
+                                <circle cx="80" cy="38" r="3" fill="#FFE4E1" opacity="0.7" />
+                                <!-- Group 3 (Visible at Stage 3) -->
+                                <circle cx="45" cy="50" r="3" fill="#FFC0CB" opacity="0.6" />
+                                <circle cx="65" cy="25" r="4" fill="#FFB6C1" opacity="0.7" />
+                                <circle cx="50" cy="45" r="4" fill="#FFB6C1" opacity="0.7" />
+                                <!-- Group 4 (Visible at Stage 4) -->
+                                <circle cx="35" cy="50" r="3" fill="#FFB6C1" opacity="0.7" />
+                                <circle cx="78" cy="45" r="3" fill="#FFB6C1" opacity="0.7" />
+                                <circle cx="42" cy="55" r="4" fill="#FFE4E1" opacity="0.8" />
+                                <!-- Group 5 - The "Quite Bloomed" state at Level 5 (Approx 15-18 total) -->
+                                <circle cx="55" cy="40" r="4" fill="#FFB6C1" opacity="0.7" />
+                                <circle cx="40" cy="60" r="3" fill="#FFB6C1" opacity="0.7" />
+                                <circle cx="72" cy="25" r="3" fill="#FF69B4" opacity="0.5" class="glow-blossom" />
+                                <circle cx="28" cy="52" r="3" fill="#FF69B4" opacity="0.5" class="glow-blossom" />
+                                <circle cx="88" cy="42" r="3" fill="#FF69B4" opacity="0.5" class="glow-blossom" />
+                                <!-- Extra Hidden blossoms for higher levels -->
+                                <circle cx="20" cy="60" r="3" fill="#FFB6C1" opacity="0.5" />
+                                <circle cx="25" cy="45" r="4" fill="#FFB6C1" opacity="0.5" />
+                                <circle cx="90" cy="30" r="5" fill="#FFB6C1" opacity="0.5" />
+                                <circle cx="75" cy="15" r="4" fill="#FFB6C1" opacity="0.5" />
+                                <circle cx="52" cy="32" r="3" fill="#FFB6C1" opacity="0.5" />
+                                <circle cx="68" cy="32" r="3" fill="#FFB6C1" opacity="0.5" />
+                                <circle cx="32" cy="38" r="4" fill="#FFB6C1" opacity="0.5" />
+                                <circle cx="82" cy="55" r="3" fill="#FFB6C1" opacity="0.5" />
+                                <circle cx="48" cy="65" r="4" fill="#FFB6C1" opacity="0.5" />
+                            </g>
+                        </svg>
+                    </div>
+                    <p>Growth Level: <span id="tree-level">0</span></p>
+                </div>
+
+                <!-- XP Bar (Full Width) -->
+                <div class="bento-item xp-card full-span">
+                    <div class="xp-header">
+                        <h3>Level 24 Progress</h3>
+                        <span>2500 / 5000 XP</span>
+                    </div>
+                    <div class="xp-track">
+                        <div class="xp-fill" style="width: 50%;"></div>
+                    </div>
+                    <p class="xp-sub">Next Level Unlocks: New Framework Mastery</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- === TAB 3: LORE SECTION === -->
+        <section id="lore" class="lore-section">
+            <h2 class="section-badge">The Lore</h2>
+
+            <div class="lore-grid">
+                <!-- Origin Story -->
+                <div class="lore-card origin">
+                    <h3>The Origin</h3>
+                    <p>Rooted in curiosity, noticing details, and wanting to understand how things work — from circuits
+                        to people. An ECE student who enjoys understanding systems, patterns, and the quiet satisfaction
+                        of figuring things out.</p>
+                </div>
+
+                <!-- Character Arc -->
+                <div class="lore-card arc">
+                    <h3>Character Arc</h3>
+                    <ul class="pixel-list">
+                        <li>Curious Student</li>
+                        <li>Systems Thinker</li>
+                        <li>Web Developer(in progress)</li>
+                    </ul>
+                </div>
+
+                <!-- Plot Twists -->
+                <div class="lore-card twists">
+                    <h3>Plot Twists</h3>
+                    <p>Overthought it. Then figured it out.</p>
+                </div>
+
+                <!-- NPCs -->
+                <div class="lore-card npcs">
+                    <h3>NPCs</h3>
+                    <div class="npc-content">
+                        <p>People. Books. Moments.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Rachitha 2.0 • Designed with Main Character Energy</p>
+    </footer>
+
+
+    <!-- Modal -->
+    <div id="join-modal" class="modal-overlay">
+        <div class="modal-content">
+            <h3>Choose Your Path</h3>
+            <div class="modal-buttons">
+                <!-- Replace # with actual links -->
+                <a href="https://www.linkedin.com/in/rachitha-gopinath-65ab6b36b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                    target="_blank" class="modal-btn linkedin">
+                    <ion-icon name="logo-linkedin"></ion-icon> LinkedIn
+                </a>
+                <a href="https://substack.com/@rachithagopinath?utm_source=share&utm_medium=android&r=6duh50"
+                    target="_blank" class="modal-btn substack">
+                    <ion-icon name="newspaper"></ion-icon> Substack
+                </a>
+            </div>
+            <button id="close-modal" class="close-text">Close</button>
+        </div>
+    </div>
+
+    <script>
+        // Bento Tilt Logic Removed
+        /* 
+        document.querySelectorAll('.lore-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.transform = `perspective(1000px) rotateX(${(y - rect.height / 2) / 20}deg) rotateY(${-(x - rect.width / 2) / 20}deg)`;
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0)';
+            });
+        });
+        */
+
+        // Modal Logic
+        const modal = document.getElementById('join-modal');
+        const joinBtn = document.querySelector('.cta-btn');
+        const closeBtn = document.getElementById('close-modal');
+
+        joinBtn.addEventListener('click', () => {
+            modal.classList.add('active');
+        });
+
+        closeBtn.addEventListener('click', () => {
+            modal.classList.remove('active');
+        });
+
+        // Close when clicking outside content
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.classList.remove('active');
+            }
+        });
+
+        // Navbar Auto-Hide Logic
+        const navLinks = document.querySelectorAll('.nav-links a');
+        const navbar = document.querySelector('.navbar');
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navbar.classList.add('nav-hidden');
+                setTimeout(() => {
+                    navbar.classList.remove('nav-hidden');
+                }, 1500); // Reappear after 1.5 seconds
+            });
+        });
+
+        // Scroll Auto-Hide Logic
+        let lastScrollTop = 0;
+        window.addEventListener('scroll', () => {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            if (scrollTop > lastScrollTop) {
+                // Scroll Down
+                navbar.classList.add('nav-hidden');
+            } else {
+                // Scroll Up
+                navbar.classList.remove('nav-hidden');
+            }
+            lastScrollTop = scrollTop;
+        });
+
+        // Random Quote Logic
+        const quotes = [
+            "Soft progress still counts"
+        ];
+
+        const quoteText = document.getElementById('quote-text');
+        const quoteBox = document.getElementById('quote-box');
+
+        // Pick a random quote
+        const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
+
+        // Inject it
+        if (quoteText) quoteText.textContent = `"${randomQuote}"`;
+
+        // Add float animation class
+        if (quoteBox) quoteBox.classList.add('float-in');
+
+        // Bonsai Tree Growth Logic
+        const xpFill = document.querySelector('.xp-fill');
+        const bonsaiContainer = document.querySelector('.bonsai-container');
+        const treeLevel = document.getElementById('tree-level');
+
+        if (xpFill && bonsaiContainer) {
+            const xpPercent = parseInt(xpFill.style.width);
+            const level = Math.floor(xpPercent / 10); // 10% per level (Level 5 = 50%)
+
+            treeLevel.textContent = level;
+
+            // Clear previous stages
+            for (let i = 1; i <= 10; i++) {
+                bonsaiContainer.classList.remove(`grow-stage-${i}`);
+            }
+
+            // Add stages based on current level
+            for (let i = 1; i <= level; i++) {
+                bonsaiContainer.classList.add(`grow-stage-${i}`);
+            }
+        }
+    </script>
+</body>
+
+</html>
